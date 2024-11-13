@@ -3,7 +3,7 @@ Retrieve customer information from the SalesLT.Customer table.  The query should
 - Sort the results by LastName in ascending order.
 - For customers with the same LastName, sort them further by CustomerID in descending order.
 
-SELECT CustomerID AS ma_khach_hang  
+SELECT CustomerID 
     , Title
     , MiddleName
     , LastName
