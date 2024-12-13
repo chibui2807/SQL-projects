@@ -1,18 +1,15 @@
-/* Bài tập 1: Từ thông tin trong bảng SalesLT.Customer, tạo ra một mã khách hàng mới
-có chứa CustomerID và CompanyName. */
+/* Exercise 1: From the information in the table SalesLT.Customer, create a new customer code that contains CustomerID and CompanyName. */
 
 SELECT CustomerID
     , CompanyName
     , CONCAT (CustomerID, ' ' , CompanyName) AS new_customerid
 FROM SalesLT.Customer
 
-/* Bài tập 2:
-Với dữ liệu trong bảng SalesLT.Product, hãy dựa vào cột khối lượng của sản phẩm để chia
-thành 4 phân khúc, đặt tên là “weight_segment”.
- - Nếu không có giá trị thì xếp vào nhóm "None"
- - Nếu khối lượng < 100 thì xếp vào nhóm "Type 1"
- - Nếu khối lượng >= 100 và < 500 thì xếp vào nhóm "Type 2"
- - Nếu khối lượng >= 500 thì xếp vào nhóm "Type 3" */
+/* Exercise 2: With the data in the SalesLT.Product table, based on the product's weight column, divide it into 4 segments and name it "weight_segment":
+- If there is no value, classify it into the "None" group
+- If the weight is less than 100, classify it into the "Type 1" group
+- If the weight is greater than or equal to 100 but less than 500, classify it into the "Type 2" group
+- If the weight is greater than or equal to 500, classify it into the "Type 3" group */
 
 SELECT ProductID
     , Weight 
@@ -25,11 +22,10 @@ SELECT ProductID
 FROM SalesLT.Product
 
 
-/* Bài tập 3:
-Với dữ liệu trong bảng SalesLT.SalesOrderHeader, hãy lấy ra các thông tin:
- - Mã đơn hàng
- - Thời gian đặt hàng biểu diễn theo định dạng: yyyy.MM.dd
- - Tuần đặt hàng là tuần mấy trong năm ? */
+/* Exercise 3: With the data in the SalesLT.SalesOrderHeader table, retrieve the following information:
+- Order ID
+- Order date in the format: yyyy.MM.dd
+- Which week of the year was the order placed? */
 
 SELECT SalesOrderID
     , OrderDate
@@ -38,8 +34,8 @@ SELECT SalesOrderID
 FROM SalesLT.SalesOrderHeader
 
 
-/* 4. Từ kết quả của bài 3, hãy xử lý thêm để có được thông tin ngày đặt hàng nhưng
-trình bày dưới dạng các thứ trong tuần. Ví dụ là Monday, Tuesday, Wednesday, ... */
+/* Exercise 4:
+From the result of Exercise 3, process further to obtain the order date presented as the day of the week. For example: Monday, Tuesday, Wednesday, ... */
 
 SELECT SalesOrderID
     , OrderDate
@@ -49,20 +45,15 @@ SELECT SalesOrderID
 FROM SalesLT.SalesOrderHeader
 
 
-/* 5. Với dữ liệu trong bảng SalesLT.SalesOrderDetails, hãy tính ra doanh thu của từng
-sản phẩm bằng công thức:
-doanh thu = volume x ( unit price - unit price discount )
-Làm tròn đến 2 chữ số thập phân. */
-
+/* Exercise 5: With the data in the SalesLT.SalesOrderDetails table, calculate the revenue for each product using the formula: Revenue = volume x (unit price - unit price discount) Round to 2 decimal places. */
 
 SELECT ProductID , OrderQty, UnitPrice, UnitPriceDiscount, 
 ROUND ((OrderQty * (UnitPrice - UnitPriceDiscount)), 2) AS revenue
 FROM SalesLT.SalesOrderDetail
 
 
-/* 6. Từ thông tin CompanyName ở bảng SalesLT.Customer, hãy thực hiện thao tác cắt
-chuỗi để lấy ra từ thứ hai trong CompanyName.
-(giả định mỗi từ được ngăn cách bởi 1 khoảng trắng) */
+/* Exercise 6: From the CompanyName information in the SalesLT.Customer table, perform a string operation to extract everything starting from the second word in the CompanyName.
+(Assume that each word is separated by a single space.) */
 
 SELECT CustomerID
     , CompanyName
