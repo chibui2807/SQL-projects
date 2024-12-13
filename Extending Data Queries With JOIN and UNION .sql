@@ -58,8 +58,6 @@ LEFT JOIN paying_method AS method
     ON his_17.payment_id = method.method_id
 WHERE description = 'success' AND method.name = 'credit card' AND MONTH(transaction_data) = 5
 
-    
-The translation of your request into English is:
 
 /* Exercise 6:
 Retrieve all transactions from January 2017 and May 2018. Then, JOIN with the product table to find information about the product group for these transactions.*/
