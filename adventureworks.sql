@@ -1,30 +1,9 @@
-﻿--CORRECT HOMEWORK LESSON 1
-
-
--- Buổi 1: 
---- Phần 1: kiến thức nền tảng SQL 
---- SQL Server: nơi chứa tất cả các cấu phần để dữ liệu: database, views, store procedure, 
---- Database: Relational database , chứa rất nhiều tables
---- Table: khóa chính, khóa ngoại
---- Star schema: Fact (bảng ghi data về các sự kiện), Dimension (chiều dữ, chiều thông)
-
---- các nhóm lệnh SQL: 4 nhóm chính 
---- nhóm lệnh: Query : lệnh truy vấn 
---- nhóm modify database : tại bảng, tạo table, xóa, thêm ... 
-
--- Thực hành viết truy vấn cơ bản: 
-
---- FROM --> WHERE --> SELECT --> ORDER BY --> LIMIT (TOP N [Percent])
-
 /* Task 1: Retrieve data for transportation reports 
 1.1 Retrieve a list of cities: Initially, you need to produce a list of all of you customers' locations. 
 Write a Transact-SQL query that queries the SalesLT.Address table and retrieves the values for City and StateProvince
 , removing duplicates , then sorts in ascending order of StateProvince and descending order of City. */
 
--- Thứ tự execution của SQL: 
--- FROM -> WHERE -> SELECT (DISTINCT)-> ORDER BY -> LIMIT(TOP N [PERCENT])
-
-SELECT TOP 5 * FROM SalesLT.Address --> nếu mn gắp table mới thì SELECT TOP 5/10 xem format của data 
+SELECT TOP 5 * FROM SalesLT.Address 
 
 SELECT DISTINCT -- loại bỏ các dòng dữ liệu bị trùng giá trị ở các columns trong lệnh SELECT 
     City
