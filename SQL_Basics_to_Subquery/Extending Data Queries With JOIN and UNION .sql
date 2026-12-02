@@ -1,4 +1,4 @@
-/* Exercise 1:
+/* Task 1:
 Retrieve the customer information and their address ID (only for customers who have an address).*/
 
 SELECT *
@@ -7,7 +7,7 @@ INNER JOIN SalesLT.CustomerAddress As cus_add -- 417 dòng
 ON cus.CustomerID = cus_add.CustomerID 
 
 
-/* Exercise 2:
+/* Task 2:
 Retrieve the information of all customers and their address IDs (if available).*/
     
 SELECT cus.CustomerID, cus_add.CustomerID, LastName, CompanyName, AddressID, AddressType
@@ -16,7 +16,7 @@ LEFT JOIN SalesLT.CustomerAddress As cus_add
 ON cus.CustomerID = cus_add.CustomerID 
 
 
-/* Exercise 3:
+/* Task 3:
 Retrieve the information of all customers and their orders. Then, exclude customers who have not placed any orders and orders that do not have a corresponding buyer.*/
     
 SELECT cus.CustomerID
@@ -29,7 +29,7 @@ ON cus.CustomerID = head.CustomerID
 WHERE head.SalesOrderID IS NOT NULL
 
 
-/* Exercise 4:
+/* Task 4:
 Retrieve all orders, and then add additional information about the customer (LastName, CompanyName) and product information (product name, price).*/
 
 SELECT detail.SalesOrderID
@@ -46,7 +46,7 @@ JOIN SalesLT.Customer AS cus
 ON head.CustomerID = cus.CustomerID 
 
 
-/* Exercise 5:
+/* Task 5:
 Retrieve all transaction information that was successfully completed in May 2017 and paid for with a credit card.*/
 
 SELECT * 
@@ -58,7 +58,7 @@ LEFT JOIN paying_method AS method
 WHERE description = 'success' AND method.name = 'credit card' AND MONTH(transaction_data) = 5
 
 
-/* Exercise 6:
+/* Task 6:
 Retrieve all transactions from January 2017 and May 2018. Then, JOIN with the product table to find information about the product group for these transactions.*/
 
 SELECT table_union.*
@@ -75,7 +75,7 @@ FROM (
 LEFT JOIN product AS pro
 
 
-/* Exercise 7:
+/* Task 7:
 Create an invoice report
 Adventure Works Cycles sells directly to retailers, and anyone who makes a purchase must receive an invoice for their order.
 You are tasked with writing a query to create a list of invoices sent to customers.
@@ -88,7 +88,7 @@ FROM SalesLT.SalesOrderHeader AS head
     INNER JOIN SalesLT.Customer AS cus 
     ON head.CustomerID = cus.CustomerID
 
-/* Exercise 8: 
+/* Task 8: 
 Retrieve customer orders along with their address information:
 Extend the query for customer orders. For customers with the address 'Main Office', retrieve the following information: full street address, city, state or province, postal code, and country or region.*/
     
@@ -105,7 +105,7 @@ FROM SalesLT.SalesOrderHeader AS head
 WHERE cus_add.AddressType = 'Main Office'
 
 
-/* Exercise 9: 
+/* Task 9: 
 Retrieve a List of Products
 A sales manager needs a list of products that have been ordered with detailed information as follows:
 - Product name (created from the string before the '-' character, e.g., "HL Road Frame". If there is no '-' character, use the default product name).
@@ -136,7 +136,7 @@ AND cate.Name LIKE '%Bike%'
 AND CAST ( ListPrice AS INT) = 2443
 
 
-/* Exercise 10:
+/* Task 10:
 Retrieve a report that includes the following information: customer_id, order_id, product_id, product_group, sub_category, category.
 The orders must meet the following conditions:
 - Generated in January 2017
@@ -149,7 +149,7 @@ LEFT JOIN product AS pro
 WHERE MONTH (transaction_date) = 1 AND product_group <> 'payment'
 
 
-/* Exercise 11:  
+/* Task 11:  
 Retrieve a report that includes the following information: customer_id, order_id, product_id, product_group, category, and payment name.
 The orders must meet the following conditions:
 - Generated from January to June 2017

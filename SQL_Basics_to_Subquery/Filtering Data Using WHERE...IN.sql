@@ -1,4 +1,4 @@
-/* Exercise 1:
+/* Task 1:
 Retrieve product information from the SalesLT.Product table. The query should:
 - Select the columns ProductID, ProductNumber, and Color.
 - Filter the results to include only products where the Color is either 'Black' or 'Red'.*/
@@ -17,7 +17,7 @@ FROM SalesLT.Product
 WHERE Color IN ('Black', 'Red')
 
 
-/* Exercise 2:
+/* Task 2:
 Retrieve product information from the SalesLT.Product table. The query should:
 - Select the columns ProductID, ProductNumber, ListPrice, and Color.
 - Filter the results to include only products where the Color is 'Black' and the ListPrice is between 100 and 1000 (inclusive).*/

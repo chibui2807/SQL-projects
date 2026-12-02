@@ -1,4 +1,4 @@
-/* Exercise 1:
+/* Task 1:
 Retrieve customer information from the SalesLT.Customer table.  The query should:
 - Display the CustomerID, Title, MiddleName, and LastName columns.
 - Sort the results by LastName in ascending order.
@@ -12,7 +12,7 @@ FROM SalesLT.Customer
 ORDER BY LastName ASC , CustomerID DESC 
 
 
-/* Exercise 2: 
+/* Task 2: 
 Retrieve products from the SalesLT.Product table where the Color is Black or Red.*/
 /* Solution 1*/
 
@@ -31,7 +31,7 @@ FROM SalesLT.Product
 WHERE Color IN ('Black', 'Red')
 
 
-/* Exercise 3: 
+/* Task 3: 
 Retrieve all products that have a color of Black and a list price between 100 and 1000.*/
 
 SELECT ProductID
