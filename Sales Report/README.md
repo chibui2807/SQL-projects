@@ -1,4 +1,4 @@
-# AdventureWorks Sales Reporting Queries
+# AdventureWorksLT – T-SQL Sales Reporting (Customers & Orders)
 
 A small collection of T-SQL reporting queries for the **AdventureWorks (SalesLT)** database. The queries answer everyday requests from a sales team: building a call sheet, finding the heaviest products, formatting customer and order data for reports, choosing a primary contact method, and finding customers with missing address data.
 

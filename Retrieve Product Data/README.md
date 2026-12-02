@@ -1,4 +1,4 @@
-# AdventureWorksLT – SQL Queries for Sales Data Analysis
+# AdventureWorksLT – T-SQL Data Retrieval (Shipping & Product Catalog)
 
 This project contains T-SQL queries on the **AdventureWorksLT** database, serving two needs: **shipping reports** and **product catalog management**. All queries are in the file `adventureworks_data_retrieval.sql`, with comments explaining the approach.
 
