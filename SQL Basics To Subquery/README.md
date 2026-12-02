@@ -2,13 +2,6 @@
 
 A small T-SQL project built on the **AdventureWorksLT** sample database (`SalesLT` schema) for Microsoft SQL Server. It collects a set of queries for exploring customers, products, and sales orders, building up from basic filtering and sorting to multi-table joins, data transformations, and subqueries.
 
-## Project Goals
-
-- Explore and filter customer and product data.
-- Transform raw values into report-ready fields (codes, groups, formatted dates, revenue).
-- Combine data from several tables into reports such as invoices and product lists.
-- Document the main subquery patterns used for more advanced analysis.
-
 ## Project Structure
 
 ```
