@@ -1,8 +1,8 @@
 -- Part 1: Use database Adventurework
 -- Task 1: Generate invoice reports
--- 1.1 Retrieve customer orders 
--- As an initial step towards generating the invoice report, write a query that returns the company name from the SalesLT.Customer table, 
--- and the sales order ID and total due from the SalesLT.SalesOrderHeader table.
+/* 1.1 Retrieve customer orders 
+As an initial step towards generating the invoice report, write a query that returns the company name from the SalesLT.Customer table,
+and the sales order ID and total due from the SalesLT.SalesOrderHeader table.*/
  
 SELECT cus.CustomerID
     , cus.CompanyName
@@ -13,8 +13,9 @@ INNER JOIN SalesLT.SalesOrderHeader AS header
 ON cus.CustomerID = header.CustomerID
 
 
--- 1.2 Retrieve customer orders with addresses
--- Extend customer orders query to include the Main Office address for each customer, including the full street address, city, state or province, postal code, and country or region
+/* 1.2 Retrieve customer orders with addresses
+Extend customer orders query to include the Main Office address for each customer, 
+including the full street address, city, state or province, postal code, and country or region.*/
 
 SELECT
    cus.CustomerID
@@ -57,20 +58,20 @@ FROM dbo.cat.Name LIKE '%Bikes%'
    AND CAST (ListPrice AS INT) = 2443 -- CAST ListPrice về INT vì ban đầu là số thập phân
 
 -- Part 2:Use database PayTM 
--- PayTM is an Indian multinational financial technology company specializing in digital payment system, e-commerce and financial services. 
--- Paytm wallet is a secure and RBI-approved digital/mobile wallet that you can use for multiple purposes. It is like digital cash that you can utilize for any kind of consumer payment. 
--- We can add money to the Paytm wallet through UPI, internet banking, or credit/debit cards. Also, we can send money from a Paytm wallet to a bank account or another person’s Paytm wallet. 
--- This is a small database of payment transactions from 2019 to 2020 of PayTM. The database includes 6 tables: 
---	•	fact_transaction: Store information of all types of transactions: Payments, Top-up, Transfers, Withdrawals
---	•	dim_scenario: Detailed description of transaction types
--- •	dim_payment_channel: Detailed description of payment methods
---	•	dim_platform: Detailed description of payment devices
---	•	dim_status: Detailed description of the results of the transaction
+/* PayTM is an Indian multinational financial technology company specializing in digital payment system, e-commerce and financial services. 
+Paytm wallet is a secure and RBI-approved digital/mobile wallet that you can use for multiple purposes. It is like digital cash that you can utilize for any kind of consumer payment. 
+We can add money to the Paytm wallet through UPI, internet banking, or credit/debit cards. Also, we can send money from a Paytm wallet to a bank account or another person’s Paytm wallet. 
+This is a small database of payment transactions from 2019 to 2020 of PayTM. The database includes 6 tables: 
+•	fact_transaction: Store information of all types of transactions: Payments, Top-up, Transfers, Withdrawals
+•	dim_scenario: Detailed description of transaction types
+•	dim_payment_channel: Detailed description of payment methods
+•	dim_platform: Detailed description of payment devices
+•	dim_status: Detailed description of the results of the transaction */
 
 -- Task 1: Retrieve reports on transaction scenarios
--- Task 1.1: Retrieve a report that includes the following information: customer_id, transaction_id, scenario_id, transaction_type, sub_category, category. These transactions must meet the following conditions: 
---	•	Were created in Jan 2019 
---	•	Transaction type is not payment
+/* Task 1.1: Retrieve a report that includes the following information: customer_id, transaction_id, scenario_id, transaction_type, sub_category, category. These transactions must meet the following conditions: 
+•	Were created in Jan 2019 
+•	Transaction type is not payment */
 
 -- Way 1
 SELECT customer_id
@@ -102,10 +103,10 @@ WHERE transaction_time BETWEEN '2019-01-01' AND '2019-02-01' -- Between lấy h�
    AND transaction_type != 'Payment'
 ORDER BY transaction_time DESC
 
--- Task 1.2: Retrieve a report that includes the following information: customer_id, transaction_id, scenario_id, transaction_type, category, payment_method. These transactions must meet the following conditions: 
---	•	Were created from Jan to June 2019
--- •	Had category type is shopping
---	•	Were paid by Bank account
+/* Task 1.2: Retrieve a report that includes the following information: customer_id, transaction_id, scenario_id, transaction_type, category, payment_method. These transactions must meet the following conditions: 
+•	Were created from Jan to June 2019
+•	Had category type is shopping
+•	Were paid by Bank account */
 
 SELECT customer_id
         , transaction_id
@@ -122,9 +123,9 @@ WHERE transaction_time BETWEEN '2019-01-01' AND '2019-06-30'
 AND category = 'Shopping' 
 AND channel.payment_method = 'Bank Account'
 
--- Task 1.3: Retrieve a report that includes the following information: customer_id, transaction_id, scenario_id, payment_method and payment_platform. These transactions must meet the following conditions: 
--- •	Were created in Jan 2019 and Jan 2020 -- data đang nằm ở 2 bảng fact (2019 và 2020) 
---	•	Had payment platform is android
+/* Task 1.3: Retrieve a report that includes the following information: customer_id, transaction_id, scenario_id, payment_method and payment_platform. These transactions must meet the following conditions: 
+•	Were created in Jan 2019 and Jan 2020 -- data đang nằm ở 2 bảng fact (2019 và 2020) 
+•	Had payment platform is android */
 
 SELECT fact_table.customer_id
     , fact_table.transaction_id
