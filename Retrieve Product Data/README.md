@@ -2,6 +2,13 @@
 
 This project contains T-SQL queries on the **AdventureWorksLT** database, serving two needs: **shipping reports** and **product catalog management**. All queries are in the file `adventureworks_data_retrieval.sql`, with comments explaining the approach.
 
+## Objectives
+
+- Retrieve a list of customer locations for shipping reports.
+- Identify the heaviest products to monitor transportation costs.
+- Filter the product catalog by color, size, and product number rules.
+- Find products that have never been ordered, to review the catalog.
+
 ## Data
 
 - **Database:** AdventureWorksLT
