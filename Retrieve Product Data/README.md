@@ -1,6 +1,6 @@
 # AdventureWorksLT – SQL Queries for Sales Data Analysis
 
-This project contains T-SQL queries on the **AdventureWorksLT** database, serving two needs: **shipping reports** and **product catalog management**. All queries are in the file `adventureworks_queries.sql`, with comments explaining the approach.
+This project contains T-SQL queries on the **AdventureWorksLT** database, serving two needs: **shipping reports** and **product catalog management**. All queries are in the file `adventureworks_data_retrieval.sql`, with comments explaining the approach.
 
 ## Objectives
 
@@ -79,6 +79,6 @@ The condition `( Color IN (...) OR Size IN (...) )` must be wrapped in parenthes
 
 ```
 .
-├── adventureworks_queries.sql   # All queries with comments
+├──adventureworks_data_retrieval.sql   # All queries with comments
 └── README.md
 ```

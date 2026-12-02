@@ -1,4 +1,3 @@
--- CORRECT HOMEWORK LESSON 2
 -- Task 1:
 
 /* 1.1 Retrieve customer names and phone numbers 
@@ -60,7 +59,7 @@ Customer ID : Company Name - for example, 78: Preferred Bikes. */
 
 SELECT * FROM SalesLT.Customer
 -- way1: ghép bằng phép +  --> Phải chuyển đổi cho đồng data types (CustomerID --> nvarchar)
--- way2: Ghép bằng CONCAT --> Khong can quan bi conflict datatype
+-- way2: Ghép bằng CONCAT 
 
 
 SELECT
