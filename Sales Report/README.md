@@ -14,20 +14,6 @@ Adventure Works' sales and logistics teams need clean, report-ready data from th
 └── README.md
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Microsoft SQL Server or Azure SQL Database
-- The **AdventureWorksLT** sample database
-- A T-SQL client such as SQL Server Management Studio, Azure Data Studio, or VS Code with the SQL Server extension
-
-### Run the queries
-
-1. Restore or attach the AdventureWorksLT database.
-2. Open `adventureworks_sales_reports.sql` and connect to that database.
-3. Run each report separately by highlighting its block and executing it. Some reports include alternative versions of the same query, so running the whole file at once will produce many result sets.
-
 ## Data Model
 
 | Table | Used for |
@@ -68,7 +54,3 @@ Adventure Works' sales and logistics teams need clean, report-ready data from th
 - Replace `NOT IN` with `NOT EXISTS` for better NULL safety and performance on larger data
 - Add parameters (for example, a salesperson filter on the call sheet)
 - Export results to CSV or connect them to a BI tool
-
-## Contributing
-
-Suggestions and fixes are welcome. Open an issue or pull request describing the report affected and the proposed change.
