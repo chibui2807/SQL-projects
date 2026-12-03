@@ -55,7 +55,7 @@ Casting the amount with `* 1.0` avoids integer-arithmetic issues in the sum. The
 ## How to run
 
 1. Restore or attach the **PayTM** database in SQL Server.
-2. Open `customer_distribution_segmentation_paytm.sql` in VS Code Studio.
+2. Open `customer_distribution_segmentation_paytm.sql` in VS Code.
 3. Run each analysis separately by selecting it and pressing **F5** (or Ctrl+E). Each block starts with its own `WITH` clause and is self-contained.
 
 ---
