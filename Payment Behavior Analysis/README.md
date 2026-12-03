@@ -61,7 +61,7 @@ A T-SQL project that analyzes 2019 PayTM payment data to answer two business que
 ## How to run
 
 1. Restore or attach the **PayTM** database in SQL Server.
-2. Open `subquery_group_by_cte_paytm.sql` in VS Code Studio.
+2. Open `subquery_group_by_cte_paytm.sql` in VS Code.
 3. Run each analysis separately by selecting it and pressing **F5** (or Ctrl+E). Each block with a `WITH` clause is self-contained.
 
 ---
