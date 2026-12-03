@@ -26,13 +26,6 @@ A collection of T-SQL projects for **Microsoft SQL Server**, built while learnin
 
 Each project folder has its own `README.md` with the business questions, tables used and known issues.
 
-## Suggested Learning Path
-
-1. **Fundamentals:** Project 1 (SQL Basics To Subquery), then Project 2 (Retrieve Product Data)
-2. **Reporting and joins:** Project 3 (Sales Report), then Project 4 (Invoice and Transaction Reports)
-3. **Subqueries, GROUP BY and CTEs:** Projects 5, 6 and 7
-4. **Window functions and time series:** Project 8
-
 ## Skills Demonstrated
 
 - Filtering, sorting and pattern matching (`WHERE`, `IN`, `BETWEEN`, `LIKE`, `ORDER BY`)
@@ -44,15 +37,6 @@ Each project folder has its own `README.md` with the business questions, tables 
 - Common table expressions (CTEs) and temp tables
 - Window functions: `LAG`, `RANK`, running and moving aggregates
 - Customer segmentation, distributions and share-of-total analysis
-
-## Getting Started
-
-1. Install **SQL Server** and a client such as SQL Server Management Studio, Azure Data Studio or VS Code with the SQL Server extension.
-2. Restore or attach the databases:
-   - **AdventureWorksLT** for projects 1 to 4
-   - **PayTM** for projects 4 to 8
-3. Open a `.sql` file, select the database (`USE <database>;`), then run each query separately by selecting it and pressing **F5** (or **Ctrl+E**).
-4. Queries starting with `WITH` are self-contained and can be run on their own.
 
 ## Repository Structure
 
@@ -68,8 +52,3 @@ Each project folder has its own `README.md` with the business questions, tables 
 ├── Time Series Analysis/
 └── README.md
 ```
-
-## Notes
-
-- Some comments in the SQL files are written in Vietnamese.
-- A few scripts have small known issues (for example a syntax error in one query, integer-division averages, `UNION` vs `UNION ALL`). They are listed in the **Notes and known issues** section of each project's README.
