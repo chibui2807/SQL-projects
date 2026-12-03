@@ -1,6 +1,6 @@
 # SQL Projects
 
-A collection of T-SQL projects for **Microsoft SQL Server**, built while learning SQL for data analysis. The projects move from basic filtering and sorting to joins, subqueries, CTEs and window functions, using two datasets: **AdventureWorksLT** (sales and products) and **PayTM** (digital payment transactions).
+A collection of T-SQL projects for **Microsoft SQL Server**, built while learning SQL for data analysis. The projects move from basic filtering and sorting to joins, subqueries, CTEs and window functions, using two private datasets: **AdventureWorksLT** (sales and products) and **PayTM** (digital payment transactions).
 
 ## Databases
 
