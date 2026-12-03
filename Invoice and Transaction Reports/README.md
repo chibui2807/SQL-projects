@@ -64,7 +64,7 @@ A T-SQL project that builds business reports by combining data across multiple t
 ## How to run
 
 1. Restore or attach the **AdventureWorksLT** and **PayTM** databases in SQL Server.
-2. Open `joins_adventureworks_paytm.sql` in VS Code Studio.
+2. Open `joins_adventureworks_paytm.sql` in VS Code.
 3. Run **Part 1** against AdventureWorksLT and **Part 2** against PayTM (switch the database with `USE <database>;`).
 4. Run each query separately by selecting it and pressing **F5** (or Ctrl+E).
 
